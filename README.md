@@ -10,8 +10,7 @@ The project solves the classic Art Gallery Problem for Polygons with Holes, impl
 
 * **Custom Triangulation Engine:** Implements Seidel's randomized incremental algorithm for trapezoidal decomposition, monotone polygon partitioning, and final triangulation in expected O(n log n) time.
 * **Complex Geometry Handling:** Successfully processes layouts where multiple internal holes are fully contained within the main polygon boundary, ensuring they do not intersect or overlap.
-* **Strict Guard Bound Calculation:** Computes the sharpest known combinatorial upper bound for the number of point guards needed for complete 360-degree visibility. For a polygon with n total vertices and h holes, the theoretical bound implemented is $\lfloor \frac{n + 2h }3 \rfloor$
-.
+* **Strict Guard Bound Calculation:** Computes the sharpest known combinatorial upper bound for the number of point guards needed for complete 360-degree visibility. For a polygon with n total vertices and h holes, the theoretical bound implemented is $$\left\lfloor \frac{n + 2h }3 \right\rfloor$$
 * **Automated Visualization:** Integrates with matplotlib to generate visual plots of the original gallery floor plan, the triangulated mesh, and the precise (x, y) coordinates of the deployed point guards.
 
 ---
